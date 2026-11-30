@@ -746,9 +746,9 @@ dependencies = [
 
 [[package]]
 name = "ct2rs"
-version = "0.11.2"
+version = "0.11.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3da365121e265cf3910f38bc956e36c200936e86022556c72eda0f4f3c17322b"
+checksum = "dd531b5c4595eb60765fc58f965a13a326b1ccc5d8c701d86392b70f5e2d3589"
 dependencies = [
  "anyhow",
  "ct2rs-sys",
@@ -762,9 +762,9 @@ dependencies = [
 
 [[package]]
 name = "ct2rs-sys"
-version = "0.11.2"
+version = "0.11.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fd0bb0e75956342681515ad9bc0644573090aa16a8bdc47d107c4c4b278113fe"
+checksum = "e75beb176740aad13df479bd1af45b83456b3118f2c3d0d75b58ecb3f4c9fc7c"
 dependencies = [
  "anyhow",
  "cmake",
@@ -1396,7 +1396,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
 dependencies = [
  "libc",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -3805,7 +3805,7 @@ dependencies = [
  "once_cell",
  "socket2 0.6.5",
  "tracing",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -6207,7 +6207,7 @@ version = "0.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
 dependencies = [
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
